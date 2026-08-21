@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Registro de Personas</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/output.css') }}">
+</head>
+
+<body id="pagina" class="bg-gray-100 min-h-screen">
+
+    <header class="bg-blue-600 text-white p-6 shadow-lg">
+        <div class="max-w-5xl mx-auto">
+            <h1 id="titulo" class="text-3xl font-bold">
+                Registro de Personas
+            </h1>
+
+            <p class="mt-2">
+                Aplicación web desarrollada con Python, Flask y Tailwind CSS
+            </p>
+        </div>
+    </header>
+
+
+    <main class="max-w-5xl mx-auto p-6">
+
+        <!-- Formulario -->
+
+        <section class="bg-white rounded-xl shadow-md p-6 mb-6">
+
+            <h2 class="text-2xl font-bold text-gray-800 mb-4">
+                Registrar persona
+            </h2>
+
+            <div class="flex flex-col md:flex-row gap-4">
+
+                <input
+                    id="nombre"
+                    type="text"
+                    placeholder="Ingrese el nombre"
+                    class="flex-1 border border-gray-300 rounded-lg p-3 focus:outline-none focus:ring-2 focus:ring-blue-500"
+                >
+
+                <button
+                    onclick="registrarPersona()"
+                    class="bg-blue-600 text-white px-6 py-3 rounded-lg hover:bg-blue-700 transition"
+                >
+                    Registrar
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- Acciones JavaScript -->
+
+        <section class="bg-white rounded-xl shadow-md p-6 mb-6">
+
+            <h2 class="text-2xl font-bold text-gray-800 mb-4">
+                Acciones con JavaScript
+            </h2>
+
+            <div class="flex flex-wrap gap-3">
+
+                <button
+                    onclick="cambiarTexto()"
+                    class="bg-green-600 text-white px-4 py-2 rounded-lg hover:bg-green-700"
+                >
+                    Cambiar texto
+                </button>
+
+                <button
+                    onclick="cambiarContenido()"
+                    class="bg-purple-600 text-white px-4 py-2 rounded-lg hover:bg-purple-700"
+                >
+                    Cambiar contenido
+                </button>
+
+                <button
+                    onclick="cambiarEstilo()"
+                    class="bg-orange-500 text-white px-4 py-2 rounded-lg hover:bg-orange-600"
+                >
+                    Cambiar estilo
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- Lista de personas -->
+
+        <section class="bg-white rounded-xl shadow-md p-6">
+
+            <h2 class="text-2xl font-bold text-gray-800 mb-4">
+                Personas registradas
+            </h2>
+
+            <div id="listaPersonas">
+
+                <p id="mensaje" class="text-gray-500">
+                    Todavía no hay personas registradas.
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <footer class="bg-gray-800 text-white text-center p-4 mt-10">
+
+        <p>
+            Proyecto desarrollado con Python + Flask + Tailwind CSS + JavaScript
+        </p>
+
+    </footer>
+
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+
+</body>
+
+</html>
